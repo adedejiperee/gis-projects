@@ -1,16 +1,18 @@
-# Ṣààrẹ Heritage Mapping Project
+# Ṣàárẹ́ Heritage Mapping Project
 A Heritage and GIS-based project, documenting and mapping the cultural heritage of Ṣààrẹ, Ifelodun LGA, Kwara State, Nigeria.
 
 ## About the Project
-The Ṣààrẹ Heritage Mapping Project examines historically and culturally significant sites within Ṣààrẹ, Ifelodun Local Government Area, Kwara State, Nigeria, through historical research and Geographic Information Systems (GIS). It combines historical information, geographical data and spatial analysis to record identified heritage sites, investigate their spatial distribution and explore their historical, cultural and social significance within the community.
+In my undergraduate research, I examined the development of tourism in Share (Ṣàárẹ́) and identified several challenges affecting the recognition, documentation and development of its heritage sites. These include inadequate documentation, weak planning, limited institutional recognition, security constraints and the effects of urbanisation on the community's historical and cultural landscape.
+
+Building on these findings, I developed the Ṣàárẹ́ Heritage Mapping Project to document selected heritage sites using Geographic Information Systems (GIS). The Ṣàárẹ́ Heritage Mapping Project examines historically and culturally significant sites within Ṣàárẹ́, Ifelodun Local Government Area, Kwara State, Nigeria, through historical research and Geographic Information Systems (GIS). It combines historical information, geographical data and spatial analysis to record identified heritage sites, investigate their spatial distribution and explore their historical, cultural and social significance within the community. Beyond establishing a spatial record, I hope this project will contribute to greater awareness of these sites, support future heritage protection efforts and provide a foundation for exploring their potential for sustainable tourism development.
 
 # Research Problem
-Rapid urbanisation, climate change and natural disasters are increasingly transforming the landscapes of smaller African communities. As settlements expand and land use changes, culturally significant landscapes face the risk of alteration, damage or disappearance. This vulnerability is further compounded by the fact that many heritage sites in these small communities lack formal recognition or protection at national and international levels, despite their importance to local histories, traditions and cultural identities. Their significance and value, however, should not depend on formal recognition.
+Despite their historical and cultural significance, heritage sites in Ṣàárẹ́ lack a systematic spatial record. Urbanisation, changing land use and conflicts continue to transform the community's landscape, sometimes altering the physical character of these sites and diminishing the importance attached to them. Without adequate documentation, their locations, historical associations and cultural significance risk becoming increasingly difficult to establish and preserve.
 
-In Ṣààrẹ, these concerns are compounded by the absence of a systematic spatial record documenting historically and culturally significant places. Information about their locations, historical associations and cultural significance has not yet been brought together in a spatially organised record. This project responds by using historical research and GIS to identify and document selected heritage sites in Ṣààrẹ. It seeks to establish a spatial record of these locations and examine their geographical distribution, contributing to the documentation of the community's historical and cultural landscape.
+This project addresses the documentation gap through historical research, community knowledge and GIS-based mapping.
 
 # Research Question
-How can historical research and Geographic Information Systems (GIS) be used to identify, document and map historically and culturally significant sites in Ṣààrẹ, and what can their spatial distribution reveal about the community's cultural landscape amid ongoing urban expansion?
+How can historical research and Geographic Information Systems (GIS) be used to document heritage sites in Ṣààrẹ, examine their spatial distribution and contribute to the understanding and preservation of the community's historical and cultural landscape?
 
 ## Project Objectives
 The project aims to:
@@ -26,7 +28,7 @@ The project aims to:
 -Contribute to the documentation and preservation of local heritage knowledge in Africa.
 
 ## Study Area
-The project focuses on Ṣààrẹ, located in Ifelodun Local Government Area, Kwara State, Nigeria.
+The project focuses on Ṣàárẹ́, located in Ifelodun Local Government Area, Kwara State, Nigeria.
 
 **Date of Data Collection:** 6–9 November 2026
 

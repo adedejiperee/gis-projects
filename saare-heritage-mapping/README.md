@@ -47,6 +47,12 @@ The project draws on historical research and spatial documentation. Its methods 
 - GIS-based maps showing the distribution of documented heritage sites
 - Historical and oral documentation of selected sites.
 
+- ## Related Research
+
+Undergraduate Research: Historical Analysis of Tourism Development in Share, Ifelodun L.G.A., Kwara State, 1976–2025.
+
+[Read my undergraduate research project](https://www.academia.edu/182910543/Historical_Analysis_of_Tourism_Development_in_Share_Ifelodun_Local_Government_Kwara_State_1976_2025)
+
 ## Map Previews
 
 ### 1. Ṣààrẹ Community Overview

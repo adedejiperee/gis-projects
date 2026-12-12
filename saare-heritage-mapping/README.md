@@ -40,14 +40,14 @@ The project draws on historical research and spatial documentation. Its methods 
 - Recording geographical coordinates.
 - Spatial mapping and analysis using QGIS
 
-  ## Project Outputs
+## Project Outputs
 - An inventory of identified heritage sites.
 - Photographic documentation of identified sites.
 - Geographical coordinates of identified sites.
 - GIS-based maps showing the distribution of documented heritage sites
 - Historical and oral documentation of selected sites.
 
-  ## Related Research
+## Related Research
 
 Undergraduate Research: Historical Analysis of Tourism Development in Share, Ifelodun L.G.A., Kwara State, 1976–2025.
 

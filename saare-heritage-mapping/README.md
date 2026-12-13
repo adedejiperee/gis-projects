@@ -1,5 +1,5 @@
 # Ṣàárẹ́ Heritage Mapping Project
-A Heritage and GIS-based project, documenting and mapping the cultural heritage of Ṣààrẹ, Ifelodun LGA, Kwara State, Nigeria.
+A Heritage and GIS-based project, documenting and mapping the cultural heritage of Ṣàárẹ́, Ifelodun LGA, Kwara State, Nigeria.
 
 ## About the Project
 In my undergraduate research, I examined the development of tourism in Share (Ṣàárẹ́) and identified several challenges affecting the recognition, documentation and development of its heritage sites. These include inadequate documentation, weak planning, limited institutional recognition, security constraints and the effects of urbanisation on the community's historical and cultural landscape.
@@ -12,7 +12,7 @@ Despite their historical and cultural significance, heritage sites in Ṣàár�
 This project addresses the documentation gap through historical research, community knowledge and GIS-based mapping.
 
 # Research Question
-How can historical research and Geographic Information Systems (GIS) be used to document heritage sites in Ṣààrẹ, examine their spatial distribution and contribute to the understanding and preservation of the community's historical and cultural landscape?
+How can Geographic Information Systems (GIS) be used to document heritage sites in Ṣàárẹ́, examine their spatial distribution and contribute to the understanding and preservation of the community's historical and cultural heritage?
 
 ## Project Objectives
 The project aims to:
@@ -55,11 +55,11 @@ Undergraduate Research: Historical Analysis of Tourism Development in Share, Ife
 
 ## Map Previews
 
-### 1. Ṣààrẹ Community Overview
+### 1. Ṣàárẹ́ Community Overview
 ![Saare Community](<maps/Saare Community.png>)
 *Download high-resolution print version: [Saare Community 2.pdf](<maps/Saare Community 2.pdf>)*
 
-### 2. Historical Compounds & Colonial Sites in Ṣààrẹ
+### 2. Historical Compounds & Colonial Sites in Ṣàárẹ́
 ![Historical compounds and colonial site in Ṣààrẹ](<maps/Historical compounds and colonial site in Şààrẹ́.png>)
 *Download high-resolution print version: [Historical compounds and colonial site in Ṣààrẹ.pdf](<maps/Historical compounds and colonial site in Şààrẹ́.pdf>)*
 
@@ -75,7 +75,7 @@ Undergraduate Research: Historical Analysis of Tourism Development in Share, Ife
 ![Odi Abo (Defence Wall)](<maps/Odi Abo (Defence Wall).png>)
 *Download high-resolution print version: [Odi Abo (Defense Wall).pdf](<maps/Odi Abo (Defense Wall).pdf>)*
 
-### 6. Ṣààrẹ and Agbonna Ridge (With Contours)
+### 6. Ṣàárẹ́ and Agbonna Ridge (With Contours)
 ![Saare and Agbonna Ridge - With Contour](<maps/Saare and Agbonna Ridge - With Contour.png>)
 
 ### 7. DEM Elevation Map of Agbonna Hill

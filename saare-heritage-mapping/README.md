@@ -57,7 +57,7 @@ Undergraduate Research: Historical Analysis of Tourism Development in Share, Ife
 
 ### 1. Ṣàárẹ́ Community Overview
 ![Saare Community](<maps/Saare Community.png>)
-*Download high-resolution print version: [Saare Community 2.pdf](<maps/Saare Community 2.pdf>)*
+*Download high-resolution print version: [Saare Community.pdf](<maps/Saare Community.pdf>)*
 
 ### 2. Historical Compounds & Colonial Sites in Ṣàárẹ́
 ![Historical compounds and colonial site in Ṣààrẹ](<maps/Historical compounds and colonial site in Şààrẹ́.png>)

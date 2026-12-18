@@ -65,7 +65,7 @@ Undergraduate Research: Historical Analysis of Tourism Development in Share, Ife
 
 ### 3. Historical Compound Distribution
 ![Historical Compound Distribution](<maps/Historical Compound Distribution.png>)
-*Download high-resolution print version: [Historical Compound Distribution 3.pdf](<maps/Historical Compound Distribution 3.pdf>)*
+*Download high-resolution print version: [Historical Compound Distribution.pdf](<maps/Historical Compound Distribution.pdf>)*
 
 ### 4. Natural and Spiritual Heritage Sites
 ![Natural and Spiritual Heritage Sites](<maps/Natural and Spiritual Heritage Sites.png>)
